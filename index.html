@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            text-align: center;
+            padding-top: 50px;
+        }
+
+        .game {
+            width: 500px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        button {
+            width: 130px;
+            height: 50px;
+            background-color: #3498db;
+            color: white;
+            font-size: 16px;
+            margin: 5px;
+        }
+
+        .win {
+            color: green;
+        }
+
+        .lose {
+            color: red;
+        }
+
+        .draw {
+            color: gray;
+        }
+
+        .history {
+            text-align: left;
+        }
+
+        #reset {
+            background-color: orange;
+            width: 180px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="game">
+
+        <h1>Камень, ножницы, бумага</h1>
+
+        <p>Выбери вариант:</p>
+
+        <button onclick="playGame('rock')">🪨 Камень</button>
+        <button onclick="playGame('scissors')">✂️ Ножницы</button>
+        <button onclick="playGame('paper')">📄 Бумага</button>
+
+        <p id="playerChoice">Твой выбор: —</p>
+        <p id="computerChoice">Выбор компьютера: —</p>
+
+        <h2 id="result">Начни игру!</h2>
+
+        <p class="score">
+            Игрок: <span id="playerScore">0</span>
+            :
+            <span id="computerScore">0</span> Компьютер
+        </p>
+
+        <p>Сыграно раундов: <span id="rounds">0</span></p>
+
+        <div class="history">
+            <h3>История игры:</h3>
+            <ul id="historyList"></ul>
+        </div>
+
+        <button id="reset" onclick="resetGame()">Начать заново</button>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
